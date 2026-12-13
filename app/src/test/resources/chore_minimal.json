@@ -1,0 +1,11 @@
+{
+  "id": 5,
+  "task_name": "Feed the dog",
+  "status": "assigned",
+  "base_units": 1,
+  "rate_per_unit": 0.5,
+  "due_date": null,
+  "assigned_user_name": null,
+  "images": null,
+  "notes": null
+}

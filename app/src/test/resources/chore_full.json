@@ -1,0 +1,35 @@
+{
+  "id": 42,
+  "task_name": "Wash the dishes",
+  "assigned_user_id": 3,
+  "assigned_user_name": "Sam",
+  "assigned_user_color": "#7c3aed",
+  "status": "payment_adjusted",
+  "due_date": "2026-11-05T06:30:00.000Z",
+  "window_start": "17:00:00",
+  "window_end": "19:00:00",
+  "base_units": "1.00",
+  "adjusted_units": "2.5",
+  "rate_per_unit": "0.10",
+  "is_paid_chore": true,
+  "unpaid_reason": null,
+  "repeat_type": "weekly",
+  "repeat_days": [1, 3, 5],
+  "ai_assisted": true,
+  "prereq_count": 2,
+  "created_at": "2026-10-01T12:00:00.000Z",
+  "some_future_field": {"x": 1},
+  "images": [
+    {"id": 7, "chore_id": 42, "image_path": "42/proof/a.webp", "image_type": "proof", "sort_order": 0, "bbox": [0.1, 0.2, 0.3, 0.4]},
+    {"id": 8, "chore_id": 42, "image_path": "42/reference/b.webp", "image_type": "reference", "sort_order": 1, "bbox": null}
+  ],
+  "notes": [
+    {"id": 1, "chore_id": 42, "user_id": 1, "note_text": "Use the blue sponge", "note_type": "task", "created_at": "2026-10-01T12:00:00.000Z"},
+    {"id": 2, "chore_id": 42, "user_id": null, "note_text": "{\"verdict\":\"done\",\"speech\":\"Nice\"}", "note_type": "ai_review", "created_at": "2026-10-02T12:00:00.000Z"}
+  ],
+  "history": [{"action": "viewed", "created_at": "2026-10-02T12:00:00.000Z", "user_name": "Mom"}],
+  "prerequisites": [
+    {"required_chore_id": 40, "task_name": "Clear table", "status": "approved", "due_date": null, "repeat_type": "none", "assigned_user_id": 3,
+     "sub_prereqs": [{"required_chore_id": 39, "task_name": "Set table", "status": "paid"}]}
+  ]
+}
